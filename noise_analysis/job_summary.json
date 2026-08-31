@@ -1,0 +1,106 @@
+[
+  {
+    "job_label": "job_1",
+    "job_id": "d9gt864honhs73ac7o6g",
+    "backend": "ibm_fez",
+    "status": "DONE",
+    "job_created_at": "2026-07-23T16:43:04.961496+08:00",
+    "calibration_time": "2026-07-23 08:07:00+08:00",
+    "qiskit_local_version": "2.5.0",
+    "qiskit_ibm_runtime_local_version": "0.48.0",
+    "qiskit_job_reported_versions": "qiskit_ibm_runtime-0.48.0,qiskit-2.5.0*,qiskit_aer-0.17.2",
+    "physical_qubits": [
+      109,
+      110,
+      111,
+      112,
+      118,
+      123,
+      124,
+      125,
+      127,
+      128,
+      129,
+      136,
+      137,
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "unique_directed_cz_edges": 20,
+    "total_cz_count": 60,
+    "queue_seconds": 21052.784836,
+    "runtime_window_seconds": 3.584773,
+    "circuits_execution_seconds": 0.035698944,
+    "qpu_charge_time_seconds": 2,
+    "raw_job_metrics": {
+      "caller": "qiskit_ibm_runtime~sampler.py",
+      "qiskit_version": "qiskit_ibm_runtime-0.48.0,qiskit-2.5.0*,qiskit_aer-0.17.2",
+      "timestamps": {
+        "created": "2026-07-23T08:43:04.961496Z",
+        "finished": "2026-07-23T14:34:01.331105Z",
+        "running": "2026-07-23T14:33:57.746332Z"
+      },
+      "usage": {
+        "qpu_charge_time_seconds": 2,
+        "status": "complete"
+      },
+      "circuits_execution_time_ns": 35698944
+    },
+    "exact_resource_evidence": "job.inputs submitted ISA circuit"
+  },
+  {
+    "job_label": "job_2",
+    "job_id": "d9hhk350k0jc738i703g",
+    "backend": "ibm_marrakesh",
+    "status": "DONE",
+    "job_created_at": "2026-07-24T15:53:48.522211+08:00",
+    "calibration_time": "2026-07-24 14:46:43+08:00",
+    "qiskit_local_version": "2.5.0",
+    "qiskit_ibm_runtime_local_version": "0.48.0",
+    "qiskit_job_reported_versions": "qiskit_ibm_runtime-0.48.0,qiskit-2.5.0*,qiskit_aer-0.17.2",
+    "physical_qubits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      35
+    ],
+    "unique_directed_cz_edges": 20,
+    "total_cz_count": 60,
+    "queue_seconds": 34.876975,
+    "runtime_window_seconds": 21.056528,
+    "circuits_execution_seconds": 0.146998016,
+    "qpu_charge_time_seconds": 2,
+    "raw_job_metrics": {
+      "caller": "qiskit_ibm_runtime~sampler.py",
+      "qiskit_version": "qiskit_ibm_runtime-0.48.0,qiskit-2.5.0*,qiskit_aer-0.17.2",
+      "timestamps": {
+        "created": "2026-07-24T07:53:48.522211Z",
+        "finished": "2026-07-24T07:54:44.455714Z",
+        "running": "2026-07-24T07:54:23.399186Z"
+      },
+      "usage": {
+        "qpu_charge_time_seconds": 2,
+        "status": "complete"
+      },
+      "circuits_execution_time_ns": 146998016
+    },
+    "exact_resource_evidence": "job.inputs submitted ISA circuit"
+  }
+]

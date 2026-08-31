@@ -1,0 +1,21 @@
+{
+  "submitted_at": "2026-07-24T15:53:48+08:00",
+  "job_id": "d9hhk350k0jc738i703g",
+  "backend": "ibm_marrakesh",
+  "oracle": "00",
+  "requested_shots": 512,
+  "optimization_level": 1,
+  "seed_transpiler": 20250723,
+  "logical_qubits": 18,
+  "logical_depth": 50,
+  "isa_depth": 113,
+  "isa_operation_counts": {
+    "sx": 112,
+    "rz": 68,
+    "cz": 60,
+    "if_else": 32,
+    "measure": 18,
+    "barrier": 9
+  },
+  "status": "submitted"
+}
